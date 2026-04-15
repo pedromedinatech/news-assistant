@@ -1,0 +1,18 @@
+user:
+  name: "Usuario"
+  language: "es"
+
+interests:
+  topics:
+    - "Tecnología e IA"
+    - "Startups y emprendimiento"
+    - "Geopolítica y mundo"
+  custom_sources:
+    - "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+    - "https://techcrunch.com/feed/"
+
+briefing:
+  auto: false              # Set to true to enable the automatic daily briefing
+  schedule: "08:00"        # Time for the automatic briefing (HH:MM, local timezone)
+  timezone: "Europe/Madrid"
+  max_stories: 5
